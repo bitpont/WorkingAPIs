@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:33:30Z",
+  "generated_at": "2026-12-19T09:10:54Z",
   "probe_origin": "https://workingapi.invalid",
   "results": {
     "melega-space-public-catalogue": {
@@ -1212,12 +1212,12 @@
     },
     "bucketlist-dream-of-the-day": {
       "status": "online",
-      "checked_at": "2026-12-14T19:10:18Z",
+      "checked_at": "2026-12-19T09:10:54Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
       "content_type": "application/json"
     }
   },
-  "checked_this_run": 24
+  "checked_this_run": 1
 }
